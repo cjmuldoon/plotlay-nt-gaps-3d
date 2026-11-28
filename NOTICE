@@ -1,0 +1,14 @@
+Fly through the West MacDonnell gaps. Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+DATA (data/)
+  The route and the gap profiles, Creative Commons Attribution 4.0 International (LICENSE-DATA). The profiles are
+  measured on AWS Terrain Tiles (Mapzen), from SRTM courtesy of the U.S. Geological Survey. The route was placed using
+  OpenStreetMap's river and road lines, (c) OpenStreetMap contributors, ODbL 1.0.
+
+VISUALS (visuals/)
+  Creative Commons Attribution 4.0 International. Keep this credit with them: "Plotlay (getplotlay.com). Heights: AWS
+  Terrain Tiles, SRTM courtesy of the U.S. Geological Survey. Aerial photo: Esri World Imagery (Esri, Vantor, Earthstar
+  Geographics)." The aerial photo appears in the pictures only.
+
+CODE (scripts/)
+  MIT licence (LICENSE).

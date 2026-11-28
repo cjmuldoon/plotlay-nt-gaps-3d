@@ -1,0 +1,58 @@
+{
+ "source": "Depths and widths measured on AWS Terrain Tiles terrarium z14 (SRTM 30 m), the heights the app used (drawfly.json built.terrainName); floor = lowest ground within 200 m of the gap, depth = lower crest minus floor across a 2 km west-east profile, width at half depth",
+ "gaps": {
+  "Heavitree Gap": {
+   "floor_m": 558,
+   "west_crest_m": 698,
+   "east_crest_m": 644,
+   "depth_m": 86,
+   "width_half_depth_m": 340,
+   "crest_to_crest_m": 1190,
+   "at": [
+    -23.72505,
+    133.86678
+   ]
+  },
+  "Simpsons Gap": {
+   "floor_m": 609,
+   "west_crest_m": 691,
+   "east_crest_m": 856,
+   "depth_m": 83,
+   "width_half_depth_m": 260,
+   "crest_to_crest_m": 1110,
+   "at": [
+    -23.6763,
+    133.71891
+   ]
+  },
+  "Standley Chasm": {
+   "floor_m": 758,
+   "west_crest_m": 819,
+   "east_crest_m": 926,
+   "depth_m": 62,
+   "width_half_depth_m": 310,
+   "crest_to_crest_m": 990,
+   "at": [
+    -23.72142,
+    133.46962
+   ]
+  },
+  "Ormiston Gorge": {
+   "floor_m": 665,
+   "west_crest_m": 918,
+   "east_crest_m": 823,
+   "depth_m": 158,
+   "width_half_depth_m": 440,
+   "crest_to_crest_m": 1340,
+   "at": [
+    -23.62703,
+    132.72812
+   ]
+  }
+ },
+ "route_km": 22.4,
+ "height_m": 140,
+ "radius_m": 10000,
+ "built_s": 9.2,
+ "terrain": "30 m satellite heights (may include buildings and trees)"
+}
